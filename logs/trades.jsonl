@@ -234,3 +234,4 @@
 {"logged_at": "2026-12-01T08:47:18.846523+00:00", "kind": "signal_check", "fired": false, "submitted": false, "reason": "market closed; next open 2026-12-01 09:30:00-05:00"}
 {"logged_at": "2026-12-02T14:35:39.199072+00:00", "kind": "signal_check", "mode": "submit", "as_of": "2026-12-02", "iv_rank": 26.58, "vix": 19.43, "skew": 152.58, "threshold": 50, "fired": false, "reason": "iv_rank 26.6 <= threshold 50"}
 {"logged_at": "2026-12-03T19:02:01.280927+00:00", "kind": "signal_check", "mode": "submit", "as_of": "2026-12-03", "iv_rank": 24.93, "vix": 19.06, "skew": 152.8, "threshold": 50, "fired": false, "reason": "iv_rank 24.9 <= threshold 50"}
+{"logged_at": "2026-12-05T00:06:39.457446+00:00", "kind": "signal_check", "fired": false, "submitted": false, "reason": "market closed; next open 2026-12-07 09:30:00-05:00"}
