@@ -289,3 +289,4 @@
 {"logged_at": "2026-12-29T23:30:20.272345+00:00", "kind": "signal_check", "fired": false, "submitted": false, "reason": "market closed; next open 2026-12-30 09:30:00-05:00"}
 {"logged_at": "2026-12-30T00:00:50.359750+00:00", "kind": "signal_check", "fired": false, "submitted": false, "reason": "market closed; next open 2026-12-30 09:30:00-05:00"}
 {"logged_at": "2026-12-31T00:08:30.501817+00:00", "kind": "signal_check", "fired": false, "submitted": false, "reason": "market closed; next open 2026-12-31 09:30:00-05:00"}
+{"logged_at": "2026-12-31T00:07:37.937697+00:00", "kind": "signal_check", "fired": false, "submitted": false, "reason": "market closed; next open 2026-12-31 09:30:00-05:00"}
